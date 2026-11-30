@@ -4,7 +4,12 @@
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>Gilded Stable</title>
+    <title>Gilded Stables</title>
+    <meta name="apple-mobile-web-app-title" content="Gilded Stables" />
+    <link rel="manifest" href="/barn/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/barn/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/barn/pwa-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/barn/pwa-512.png" />
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       /* These styles make the body full-height */
@@ -23,7 +28,9 @@
         flex: 1;
       }
     </style>
-  <link rel="icon" href="/barn/favicon.ico"/></head>
+  <meta name="theme-color" content="#060A1C">
+<meta name="description" content="A barn notebook for a small stable. Horses, care, and money stay on this phone.">
+<link rel="icon" href="/barn/favicon.ico"/></head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
@@ -48,6 +55,6 @@
         history.replaceState = function (s, t, url) { return rs.call(this, s, t, fix(url)); };
       })();
     </script>
-  <script src="/barn/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/barn/_expo/static/js/web/__common-0d804ce271e1f0849f48464e632fc3b7.js" defer></script><script src="/barn/_expo/static/js/web/entry-1d8e0d7ba006a8b7f120c9563ab21dc0.js" defer></script>
+  <script src="/barn/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/barn/_expo/static/js/web/__common-8dccdc3c1957e38c7a66ae48f44e3c46.js" defer></script><script src="/barn/_expo/static/js/web/entry-584f5dd83edebd130299875b065345b2.js" defer></script>
 </body>
 </html>
